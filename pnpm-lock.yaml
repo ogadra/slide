@@ -64,13 +64,13 @@ importers:
     dependencies:
       '@hono/vite-dev-server':
         specifier: ^0.26.1
-        version: 0.26.1(hono@4.13.23)(miniflare@4.20260617.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))
+        version: 0.26.1(hono@5.0.0)(miniflare@4.20260617.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))
       bcrypt-ts:
         specifier: ^9.0.3
         version: 9.0.3
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.0
+        version: 5.0.0
       nanoid:
         specifier: ^6.0.2
         version: 6.0.2
@@ -4032,9 +4032,13 @@ packages:
   hey-listen@1.0.8:
     resolution: {integrity: sha512-COpmrF2NOg4TBWUJ5UVyaCU2A88wEMkUPK4hNqyCkqHbxT92BbvfjoSozkAIIm6XhicGlJHhFdullInrdhwU8Q==}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.24:
+    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
+
+  hono@5.0.0:
+    resolution: {integrity: sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==}
+    engines: {node: '>=22.12.0'}
 
   hookable@5.5.3:
     resolution: {integrity: sha512-Yc+BQe8SvoXH1643Qez1zqLRmbA5rCL+sSmk6TVos0LWVfNIB7PGncdlId77WzLGSIB5KaWgTaNTs2lNVEI6VQ==}
@@ -6342,7 +6346,7 @@ snapshots:
       '@cloudflare/containers': 0.3.7
       aws4fetch: 1.0.20
       capnweb: 0.8.0
-      hono: 4.13.23
+      hono: 4.13.24
     optionalDependencies:
       '@xterm/xterm': 6.0.0
 
@@ -6686,14 +6690,18 @@ snapshots:
     dependencies:
       markdown-it: 13.0.2
 
-  '@hono/node-server@1.19.17(hono@4.13.23)':
+  '@hono/node-server@1.19.17(hono@4.13.24)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.24
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.23)(miniflare@4.20260617.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@hono/node-server@1.19.17(hono@5.0.0)':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.23)
-      hono: 4.13.23
+      hono: 5.0.0
+
+  '@hono/vite-dev-server@0.26.1(hono@5.0.0)(miniflare@4.20260617.1)(wrangler@4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))':
+    dependencies:
+      '@hono/node-server': 1.19.17(hono@5.0.0)
+      hono: 5.0.0
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 4.20260617.1
@@ -7137,9 +7145,9 @@ snapshots:
 
   '@modelcontextprotocol/node@2.1.2(@modelcontextprotocol/server@2.4.0)':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.23)
+      '@hono/node-server': 1.19.17(hono@4.13.24)
       '@modelcontextprotocol/server': 2.4.0
-      hono: 4.13.23
+      hono: 4.13.24
 
   '@modelcontextprotocol/server@2.4.0':
     dependencies:
@@ -10192,7 +10200,9 @@ snapshots:
 
   hey-listen@1.0.8: {}
 
-  hono@4.13.23: {}
+  hono@4.13.24: {}
+
+  hono@5.0.0: {}
 
   hookable@5.5.3: {}
 
