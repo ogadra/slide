@@ -64,7 +64,7 @@ importers:
     dependencies:
       '@hono/vite-dev-server':
         specifier: ^0.26.1
-        version: 0.26.1(hono@4.13.23)(miniflare@5.20261208.1(@types/node@26.6.11))(wrangler@4.173.1(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))
+        version: 0.26.1(hono@4.13.23)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12)(vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))
       bcrypt-ts:
         specifier: ^9.0.3
         version: 9.0.3
@@ -85,8 +85,8 @@ importers:
         specifier: ^5.20261209.1
         version: 5.20261209.1
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -2151,11 +2151,8 @@ packages:
   '@types/node@18.19.130':
     resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
 
-  '@types/node@22.20.7':
-    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
-
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@22.20.8':
+    resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
@@ -6253,16 +6250,6 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261209.1': {}
 
-  '@cloudflare/workers-utils@0.64.0(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      '@cspotcode/source-map-support': 0.8.1
-      chalk: 5.3.0
-      dotenv: 16.3.1
-      undici: 8.13.1
-    optionalDependencies:
-      vitest: 4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-    optional: true
-
   '@cloudflare/workers-utils@0.64.0(vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
@@ -6503,14 +6490,14 @@ snapshots:
     dependencies:
       hono: 4.13.23
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.23)(miniflare@5.20261208.1(@types/node@26.6.11))(wrangler@4.173.1(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@hono/vite-dev-server@0.26.1(hono@4.13.23)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12)(vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
       '@hono/node-server': 1.19.17(hono@4.13.23)
       hono: 4.13.23
       minimatch: 9.0.9
     optionalDependencies:
-      miniflare: 5.20261208.1(@types/node@26.6.11)
-      wrangler: 4.173.1(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
+      miniflare: 5.20261208.1(@types/node@26.6.12)
+      wrangler: 4.173.1(@types/node@26.6.12)(vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
 
   '@iconify-json/carbon@1.2.30':
     dependencies:
@@ -7998,13 +7985,9 @@ snapshots:
     dependencies:
       undici-types: 5.26.5
 
-  '@types/node@22.20.7':
+  '@types/node@22.20.8':
     dependencies:
       undici-types: 6.21.0
-
-  '@types/node@26.6.11':
-    dependencies:
-      undici-types: 8.9.0
 
   '@types/node@26.6.12':
     dependencies:
@@ -8517,15 +8500,6 @@ snapshots:
       '@vitest/utils': 4.1.11
       chai: 6.2.2
       tinyrainbow: 3.1.1
-
-  '@vitest/mocker@4.1.11(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@vitest/spy': 4.1.11
-      estree-walker: 3.0.3
-      magic-string: 0.30.21
-    optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-    optional: true
 
   '@vitest/mocker@4.1.11(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
@@ -10655,23 +10629,6 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  miniflare@5.20261208.1(@types/node@26.6.11):
-    dependencies:
-      '@cloudflare/workers-types': 5.20261208.1
-      '@cspotcode/source-map-support': 0.8.1
-      '@types/ws': 8.5.10
-      sharp: 0.35.5(@types/node@26.6.11)
-      undici: 8.13.1
-      workerd: 1.20261208.1
-      ws: 8.23.1
-      youch: 4.1.0-beta.10
-      zod: 4.6.6
-    transitivePeerDependencies:
-      - '@types/node'
-      - bufferutil
-      - utf-8-validate
-    optional: true
-
   miniflare@5.20261208.1(@types/node@26.6.12):
     dependencies:
       '@cloudflare/workers-types': 5.20261208.1
@@ -10980,7 +10937,7 @@ snapshots:
 
   pptxgenjs@4.0.1:
     dependencies:
-      '@types/node': 22.20.7
+      '@types/node': 22.20.8
       https: 1.0.0
       image-size: 1.2.1
       jszip: 3.10.2
@@ -11209,40 +11166,6 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.2
       '@img/sharp-win32-ia32': 0.35.2
       '@img/sharp-win32-x64': 0.35.2
-
-  sharp@0.35.5(@types/node@26.6.11):
-    dependencies:
-      '@img/colour': 1.1.0
-      detect-libc: 2.1.2
-      semver: 7.8.6
-    optionalDependencies:
-      '@img/sharp-darwin-arm64': 0.35.5
-      '@img/sharp-darwin-x64': 0.35.5
-      '@img/sharp-freebsd-wasm32': 0.35.5
-      '@img/sharp-libvips-darwin-arm64': 1.3.4
-      '@img/sharp-libvips-darwin-x64': 1.3.4
-      '@img/sharp-libvips-linux-arm': 1.3.4
-      '@img/sharp-libvips-linux-arm64': 1.3.4
-      '@img/sharp-libvips-linux-ppc64': 1.3.4
-      '@img/sharp-libvips-linux-riscv64': 1.3.4
-      '@img/sharp-libvips-linux-s390x': 1.3.4
-      '@img/sharp-libvips-linux-x64': 1.3.4
-      '@img/sharp-libvips-linuxmusl-arm64': 1.3.4
-      '@img/sharp-libvips-linuxmusl-x64': 1.3.4
-      '@img/sharp-linux-arm': 0.35.5
-      '@img/sharp-linux-arm64': 0.35.5
-      '@img/sharp-linux-ppc64': 0.35.5
-      '@img/sharp-linux-riscv64': 0.35.5
-      '@img/sharp-linux-s390x': 0.35.5
-      '@img/sharp-linux-x64': 0.35.5
-      '@img/sharp-linuxmusl-arm64': 0.35.5
-      '@img/sharp-linuxmusl-x64': 0.35.5
-      '@img/sharp-webcontainers-wasm32': 0.35.5
-      '@img/sharp-win32-arm64': 0.35.5
-      '@img/sharp-win32-ia32': 0.35.5
-      '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.11
-    optional: true
 
   sharp@0.35.5(@types/node@26.6.12):
     dependencies:
@@ -11964,22 +11887,6 @@ snapshots:
       '@types/node': 26.6.12
       fsevents: 2.3.3
 
-  vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
-    dependencies:
-      lightningcss: 1.33.0
-      picomatch: 4.0.7
-      postcss: 8.5.34
-      rolldown: 1.4.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 26.6.11
-      esbuild: 0.28.2
-      fsevents: 2.3.3
-      jiti: 2.7.0
-      napi-windows-process-start-time: 0.1.0
-      yaml: 2.9.1
-    optional: true
-
   vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
@@ -11998,34 +11905,6 @@ snapshots:
   vitefu@1.1.3(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
       vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-
-  vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
-    dependencies:
-      '@vitest/expect': 4.1.11
-      '@vitest/mocker': 4.1.11(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      '@vitest/pretty-format': 4.1.11
-      '@vitest/runner': 4.1.11
-      '@vitest/snapshot': 4.1.11
-      '@vitest/spy': 4.1.11
-      '@vitest/utils': 4.1.11
-      es-module-lexer: 2.3.2
-      expect-type: 1.4.0
-      magic-string: 0.30.21
-      obug: 2.1.4
-      pathe: 2.0.3
-      picomatch: 4.0.5
-      std-env: 4.2.0
-      tinybench: 2.9.0
-      tinyexec: 1.3.0
-      tinyglobby: 0.2.17
-      tinyrainbow: 3.1.1
-      vite: 8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      why-is-node-running: 2.3.0
-    optionalDependencies:
-      '@types/node': 26.6.11
-    transitivePeerDependencies:
-      - msw
-    optional: true
 
   vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
@@ -12200,33 +12079,6 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
-
-  wrangler@4.173.1(@types/node@26.6.11)(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))):
-    dependencies:
-      '@cloudflare/kv-asset-handler': 0.5.1
-      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)
-      '@cloudflare/workers-types': 5.20261208.1
-      '@cloudflare/workers-utils': 0.64.0(vitest@4.1.11(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
-      '@cspotcode/source-map-support': 0.8.1
-      '@types/yargs': 17.0.24
-      cloudflare: 5.2.0
-      devtools-protocol: 0.0.1182435
-      esbuild: 0.28.2
-      miniflare: 5.20261208.1(@types/node@26.6.11)
-      path-to-regexp: 6.3.0
-      undici: 8.13.1
-      unenv: 2.0.0-rc.24
-      workerd: 1.20261208.1
-    optionalDependencies:
-      fsevents: 2.3.3
-    transitivePeerDependencies:
-      - '@types/node'
-      - bufferutil
-      - encoding
-      - kerberos
-      - utf-8-validate
-      - vitest
-    optional: true
 
   wrangler@4.173.1(@types/node@26.6.12)(vitest@4.1.11(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))):
     dependencies:
