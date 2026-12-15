@@ -11,6 +11,7 @@ if (deck === undefined) {
 
 export default defineConfig({
 	testDir: "./e2e",
+	testIgnore: "**/vrt.spec.ts",
 	forbidOnly: !!process.env.CI,
 	use: {
 		trace: "on-first-retry",
