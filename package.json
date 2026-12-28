@@ -39,7 +39,7 @@
     "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "vue-i18n": "^11.5.3"
+    "vue-i18n": "^11.6.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
