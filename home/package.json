@@ -15,7 +15,7 @@
     "typecheck": "pnpm run generate && pnpm -w run generate:types && tsc --noEmit"
   },
   "dependencies": {
-    "@hono/vite-dev-server": "^0.26.1",
+    "@hono/vite-dev-server": "^0.27.0",
     "bcrypt-ts": "^9.0.3",
     "hono": "^4.13.23",
     "nanoid": "^6.0.2"
